@@ -1,0 +1,24 @@
+[
+  {
+    "zephyr_id": "MEM-01",
+    "nodeid": "tests/test_member.py::test_search_found",
+    "status": "Pass",
+    "duration_ms": 16576,
+    "error": "",
+    "screenshots": [
+      "results\\screenshots\\MEM-01_01_tim-co-ket-qua.png",
+      "results\\screenshots\\MEM-01_02_FINAL-PASS.png"
+    ]
+  },
+  {
+    "zephyr_id": "MEM-02",
+    "nodeid": "tests/test_member.py::test_search_not_found",
+    "status": "Pass",
+    "duration_ms": 22201,
+    "error": "",
+    "screenshots": [
+      "results\\screenshots\\MEM-02_01_tim-khong-co-ket-qua.png",
+      "results\\screenshots\\MEM-02_02_FINAL-PASS.png"
+    ]
+  }
+]
