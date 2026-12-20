@@ -32,8 +32,10 @@ for r in results:
     if r.get("error"):
         comment += f"<br><pre>{r['error'][:1500]}</pre>"
     ex = z.create_execution(case_key, cycle["key"], r["status"], comment, r["duration_ms"])
+    # API tạo execution chỉ trả về "id" (số), không có "key" -> dùng id (API chấp nhận cả id lẫn key)
+    ex_ref = ex.get("key") or ex.get("id")
     try:
-        z.link_issue_to_execution(ex["key"], issue["id"])
+        z.link_issue_to_execution(ex_ref, issue["id"])
     except ApiError as e:
         print("  (không link được issue, ảnh vẫn nằm ở", issue["key"], ")", str(e)[:150])
-    print(f"{r['zephyr_id']:8} {r['status']:5} -> {ex['key']}")
+    print(f"{r['zephyr_id']:8} {r['status']:5} -> {ex_ref}")

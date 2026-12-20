@@ -1,0 +1,213 @@
+[
+  {
+    "zephyr_id": "AUTH-01",
+    "nodeid": "tests/test_auth.py::test_register_success",
+    "status": "Pass",
+    "duration_ms": 16426,
+    "error": "",
+    "screenshots": [
+      "results\\screenshots\\AUTH-01_01_form-dang-ky.png",
+      "results\\screenshots\\AUTH-01_02_sau-khi-dang-ky.png",
+      "results\\screenshots\\AUTH-01_03_FINAL-PASS.png"
+    ]
+  },
+  {
+    "zephyr_id": "AUTH-02",
+    "nodeid": "tests/test_auth.py::test_register_duplicate_email",
+    "status": "Pass",
+    "duration_ms": 16684,
+    "error": "",
+    "screenshots": [
+      "results\\screenshots\\AUTH-02_01_email-trung.png",
+      "results\\screenshots\\AUTH-02_02_FINAL-PASS.png"
+    ]
+  },
+  {
+    "zephyr_id": "AUTH-03",
+    "nodeid": "tests/test_auth.py::test_register_empty_fields",
+    "status": "Pass",
+    "duration_ms": 6621,
+    "error": "",
+    "screenshots": [
+      "results\\screenshots\\AUTH-03_01_de-trong.png",
+      "results\\screenshots\\AUTH-03_02_FINAL-PASS.png"
+    ]
+  },
+  {
+    "zephyr_id": "AUTH-04",
+    "nodeid": "tests/test_auth.py::test_login_success",
+    "status": "Pass",
+    "duration_ms": 14026,
+    "error": "",
+    "screenshots": [
+      "results\\screenshots\\AUTH-04_01_sau-khi-bam-dang-nhap.png",
+      "results\\screenshots\\AUTH-04_02_FINAL-PASS.png"
+    ]
+  },
+  {
+    "zephyr_id": "AUTH-05",
+    "nodeid": "tests/test_auth.py::test_login_wrong_password",
+    "status": "Pass",
+    "duration_ms": 12961,
+    "error": "",
+    "screenshots": [
+      "results\\screenshots\\AUTH-05_01_sai-mat-khau.png",
+      "results\\screenshots\\AUTH-05_02_FINAL-PASS.png"
+    ]
+  },
+  {
+    "zephyr_id": "AUTH-06",
+    "nodeid": "tests/test_auth.py::test_login_empty",
+    "status": "Pass",
+    "duration_ms": 4657,
+    "error": "",
+    "screenshots": [
+      "results\\screenshots\\AUTH-06_01_de-trong.png",
+      "results\\screenshots\\AUTH-06_02_FINAL-PASS.png"
+    ]
+  },
+  {
+    "zephyr_id": "AUTH-07",
+    "nodeid": "tests/test_auth.py::test_logout",
+    "status": "Pass",
+    "duration_ms": 17013,
+    "error": "",
+    "screenshots": [
+      "results\\screenshots\\AUTH-07_01_sau-dang-xuat.png",
+      "results\\screenshots\\AUTH-07_02_FINAL-PASS.png"
+    ]
+  },
+  {
+    "zephyr_id": "AUTH-08",
+    "nodeid": "tests/test_auth.py::test_session_persists",
+    "status": "Pass",
+    "duration_ms": 14020,
+    "error": "",
+    "screenshots": [
+      "results\\screenshots\\AUTH-08_01_sau-khi-mo-lai.png",
+      "results\\screenshots\\AUTH-08_02_FINAL-PASS.png"
+    ]
+  },
+  {
+    "zephyr_id": "MEM-01",
+    "nodeid": "tests/test_member.py::test_search_found",
+    "status": "Pass",
+    "duration_ms": 18464,
+    "error": "",
+    "screenshots": [
+      "results\\screenshots\\MEM-01_01_tim-co-ket-qua.png",
+      "results\\screenshots\\MEM-01_02_FINAL-PASS.png"
+    ]
+  },
+  {
+    "zephyr_id": "MEM-02",
+    "nodeid": "tests/test_member.py::test_search_not_found",
+    "status": "Pass",
+    "duration_ms": 22751,
+    "error": "",
+    "screenshots": [
+      "results\\screenshots\\MEM-02_01_tim-khong-co-ket-qua.png",
+      "results\\screenshots\\MEM-02_02_FINAL-PASS.png"
+    ]
+  },
+  {
+    "zephyr_id": "MEM-03",
+    "nodeid": "tests/test_member.py::test_filter_todo",
+    "status": "Pass",
+    "duration_ms": 13724,
+    "error": "",
+    "screenshots": [
+      "results\\screenshots\\MEM-03_01_loc-can-lam.png",
+      "results\\screenshots\\MEM-03_02_FINAL-PASS.png"
+    ]
+  },
+  {
+    "zephyr_id": "MEM-04",
+    "nodeid": "tests/test_member.py::test_filter_done_hides_todo",
+    "status": "Pass",
+    "duration_ms": 17981,
+    "error": "",
+    "screenshots": [
+      "results\\screenshots\\MEM-04_01_loc-hoan-thanh.png",
+      "results\\screenshots\\MEM-04_02_FINAL-PASS.png"
+    ]
+  },
+  {
+    "zephyr_id": "MEM-05",
+    "nodeid": "tests/test_member.py::test_stat_todo_increases",
+    "status": "Pass",
+    "duration_ms": 15511,
+    "error": "",
+    "screenshots": [
+      "results\\screenshots\\MEM-05_01_thong-ke.png",
+      "results\\screenshots\\MEM-05_02_FINAL-PASS.png"
+    ]
+  },
+  {
+    "zephyr_id": "TASK-01",
+    "nodeid": "tests/test_tasks.py::test_task_list_shown",
+    "status": "Pass",
+    "duration_ms": 474,
+    "error": "",
+    "screenshots": [
+      "results\\screenshots\\TASK-01_01_danh-sach.png",
+      "results\\screenshots\\TASK-01_02_FINAL-PASS.png"
+    ]
+  },
+  {
+    "zephyr_id": "TASK-02",
+    "nodeid": "tests/test_tasks.py::test_create_task",
+    "status": "Pass",
+    "duration_ms": 8960,
+    "error": "",
+    "screenshots": [
+      "results\\screenshots\\TASK-02_01_sau-khi-luu.png",
+      "results\\screenshots\\TASK-02_02_FINAL-PASS.png"
+    ]
+  },
+  {
+    "zephyr_id": "TASK-03",
+    "nodeid": "tests/test_tasks.py::test_create_task_empty_title",
+    "status": "Pass",
+    "duration_ms": 1938,
+    "error": "",
+    "screenshots": [
+      "results\\screenshots\\TASK-03_01_tieu-de-trong.png",
+      "results\\screenshots\\TASK-03_02_FINAL-PASS.png"
+    ]
+  },
+  {
+    "zephyr_id": "TASK-04",
+    "nodeid": "tests/test_tasks.py::test_task_detail",
+    "status": "Pass",
+    "duration_ms": 14671,
+    "error": "",
+    "screenshots": [
+      "results\\screenshots\\TASK-04_01_chi-tiet.png",
+      "results\\screenshots\\TASK-04_02_FINAL-PASS.png"
+    ]
+  },
+  {
+    "zephyr_id": "TASK-05",
+    "nodeid": "tests/test_tasks.py::test_edit_task",
+    "status": "Pass",
+    "duration_ms": 21747,
+    "error": "",
+    "screenshots": [
+      "results\\screenshots\\TASK-05_01_sau-khi-sua.png",
+      "results\\screenshots\\TASK-05_02_FINAL-PASS.png"
+    ]
+  },
+  {
+    "zephyr_id": "TASK-06",
+    "nodeid": "tests/test_tasks.py::test_change_status",
+    "status": "Pass",
+    "duration_ms": 22553,
+    "error": "",
+    "screenshots": [
+      "results\\screenshots\\TASK-06_01_doi-trang-thai.png",
+      "results\\screenshots\\TASK-06_02_sau-khi-mo-lai.png",
+      "results\\screenshots\\TASK-06_03_FINAL-PASS.png"
+    ]
+  }
+]

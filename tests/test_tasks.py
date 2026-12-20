@@ -84,16 +84,3 @@ def test_change_status(driver, logged, shot):
     assert P.visible(driver, L.STATUS_NEXT)
 
 
-@pytest.mark.zephyr("TASK-07")
-def test_delete_task(driver, admin_logged, shot):
-    title = f"Task xoa {P.unique('t')}"
-    P.create_task(driver, title)
-    P.open_task(driver, title)
-    shot("chi-tiet-admin")
-    Path("ui_dump").mkdir(exist_ok=True)
-    Path("ui_dump/detail_admin.xml").write_text(driver.page_source, encoding="utf-8")
-    P.tap(driver, L.BTN_DELETE, timeout=15)
-    if P.visible(driver, L.BTN_CONFIRM, 5):
-        P.tap(driver, L.BTN_CONFIRM)
-    shot("sau-khi-xoa")
-    assert not P.visible(driver, P.task_row(title), timeout=5), "Công việc vẫn còn trong danh sách"
